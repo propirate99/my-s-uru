@@ -1,46 +1,299 @@
 {
+  "meta": {
+    "city": "Mysuru, Karnataka, India",
+    "origin_lat_lon": [12.3052, 76.6552],
+    "projection": "Condensed metric OSM projection centered on Mysuru Palace [0, 0] (+X East, +Z South)",
+    "source": "OpenStreetMap Overpass API + Namma Mysuru condensation"
+  },
   "locations": [
     {
+      "id": "mysuru_palace",
       "name": "Mysuru Palace",
+      "kannada": "ಮೈಸೂರು ಅರಮನೆ",
       "type": "landmark",
       "pos": [0, 0],
-      "description": "The historical heart of Mysuru."
+      "lat_lon": [12.30525, 76.6552],
+      "footprint": [110, 74],
+      "enterable": true,
+      "interiors": ["Durbar Hall", "Kalyana Mantapa", "Ambavilasa", "Gombe Thotti", "Wrestling Courtyard"],
+      "description": "Amba Vilas Palace — the Indo-Saracenic heart of Mysuru with fort walls, four cardinal gates, and walk-in royal halls."
     },
     {
-      "name": "Chamundi Hill",
+      "id": "clock_tower",
+      "name": "Silver Jubilee Clock Tower",
+      "kannada": "ಚಿಕ್ಕಗಡಿಯಾರ",
       "type": "landmark",
-      "pos": [5, -10],
-      "description": "Hilltop temple with panoramic city views."
+      "pos": [28, -132],
+      "lat_lon": [12.30989, 76.65615],
+      "footprint": [14, 14],
+      "enterable": false,
+      "description": "Chikkagadiyara — iconic 1927 stone clock tower at the Palace north-east plaza."
     },
     {
-      "name": "Kukkarahalli Lake",
+      "id": "town_hall",
+      "name": "Town Hall",
+      "kannada": "ಪುರಭವನ",
       "type": "landmark",
-      "pos": [-8, 2],
-      "description": "Serene lake popular for morning walks."
+      "pos": [-8, -118],
+      "lat_lon": [12.30954, 76.65497],
+      "footprint": [40, 26],
+      "enterable": false,
+      "description": "Sri Rangacharlu Memorial Hall facing the Palace northern avenue."
     },
     {
-      "name": "St. Philomena's Church",
-      "type": "landmark",
-      "pos": [3, 8],
-      "description": "Gothic style cathedral."
-    },
-    {
+      "id": "devaraja_market",
       "name": "Devaraja Market",
+      "kannada": "ದೇವರಾಜ ಮಾರುಕಟ್ಟೆ",
       "type": "landmark",
-      "pos": [1, 2],
-      "description": "Centuries-old bustling traditional market."
+      "pos": [-86, -158],
+      "lat_lon": [12.31086, 76.65203],
+      "footprint": [72, 64],
+      "enterable": true,
+      "interiors": ["Bazaar Central Courtyard", "Flower & Garland Arcade", "Fruit & Spice Lanes"],
+      "description": "Centuries-old covered bazaar along Sayyaji Rao Road with vaulted gates and vibrant stalls."
     },
     {
+      "id": "jaganmohan_palace",
+      "name": "Jaganmohan Palace",
+      "kannada": "ಜಗನ್ಮೋಹನ ಅರಮನೆ",
+      "type": "landmark",
+      "pos": [-150, -44],
+      "lat_lon": [12.30679, 76.64968],
+      "footprint": [52, 42],
+      "enterable": true,
+      "interiors": ["Royal Lobby & Staircase", "Ravi Varma Gallery Hall"],
+      "description": "1861 heritage palace and art gallery west of Amba Vilas Palace."
+    },
+    {
+      "id": "ksrtc_bus_stand",
+      "name": "KSRTC Suburban Bus Stand",
+      "kannada": "ಮೈಸೂರು ಬಸ್ ನಿಲ್ದಾಣ",
+      "type": "transit",
+      "pos": [88, -204],
+      "lat_lon": [12.31257, 76.65841],
+      "footprint": [78, 52],
+      "enterable": false,
+      "description": "Bustling KSRTC regional transit hub with arched shelter bays and bus bays."
+    },
+    {
+      "id": "st_philomenas_church",
+      "name": "St. Philomena's Church",
+      "kannada": "ಸಂತ ಫಿಲೋಮಿನಾ ಚರ್ಚ್",
+      "type": "landmark",
+      "pos": [84, -340],
+      "lat_lon": [12.32104, 76.6583],
+      "footprint": [46, 76],
+      "enterable": true,
+      "interiors": ["Vaulted Gothic Nave", "Stained-Glass Sanctuary"],
+      "description": "Neo-Gothic cathedral along Ashoka Road famous for twin 175-foot spires and stained glass."
+    },
+    {
+      "id": "mall_of_mysore",
+      "name": "Mall of Mysore",
+      "kannada": "ಮಾಲ್ ಆಫ್ ಮೈಸೂರು",
+      "type": "landmark",
+      "pos": [235, 188],
+      "lat_lon": [12.29784, 76.6643],
+      "footprint": [74, 54],
+      "enterable": true,
+      "interiors": ["Multi-Level Skylight Atrium", "Retail Galleries & Ramps"],
+      "description": "Modern multi-level shopping atrium near the racecourse and zoo corridor."
+    },
+    {
+      "id": "mysuru_zoo",
+      "name": "Mysuru Zoo",
+      "kannada": "ಮೈಸೂರು ಮೃಗಾಲಯ",
+      "type": "landmark",
+      "pos": [315, 118],
+      "lat_lon": [12.30078, 76.66758],
+      "footprint": [96, 86],
+      "enterable": false,
+      "description": "Sri Chamarajendra Zoological Gardens — grand heritage entrance arch and lush canopy grounds."
+    },
+    {
+      "id": "karanji_lake",
+      "name": "Karanji Lake",
+      "kannada": "ಕಾರಂಜಿ ಕೆರೆ",
+      "type": "nature",
+      "pos": [425, 86],
+      "lat_lon": [12.30205, 76.67366],
+      "footprint": [155, 125],
+      "enterable": false,
+      "description": "Tranquil lake east of the zoo with wooden boardwalk, boating pier, and lakeside greenery."
+    },
+    {
+      "id": "kukkarahalli_lake",
+      "name": "Kukkarahalli Lake",
+      "kannada": "ಕುಕ್ಕರಹಳ್ಳಿ ಕೆರೆ",
+      "type": "nature",
+      "pos": [-360, -105],
+      "lat_lon": [12.31037, 76.63208],
+      "footprint": [150, 120],
+      "enterable": false,
+      "description": "Serene western lake beside Mysuru University popular for morning walks."
+    },
+    {
+      "id": "krs_brindavan",
+      "name": "KRS Dam & Brindavan Gardens",
+      "kannada": "ಕೆ.ಆರ್.ಎಸ್ ಮತ್ತು ಬೃಂದಾವನ",
+      "type": "nature",
+      "pos": [-390, -390],
+      "lat_lon": [12.42385, 76.5745],
+      "footprint": [200, 160],
+      "enterable": false,
+      "description": "Condensed northwest reservoir zone featuring Krishna Raja Sagara dam crest wall, illuminated fountains, and terraced gardens."
+    },
+    {
+      "id": "chamundi_hill",
+      "name": "Chamundi Hill",
+      "kannada": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
+      "type": "landmark",
+      "pos": [260, 480],
+      "lat_lon": [12.27479, 76.67029],
+      "footprint": [320, 240],
+      "enterable": false,
+      "description": "Iconic southern ridge and hilltop temple gopura overlooking the Mysuru skyline."
+    },
+    {
+      "id": "vijayanagar",
       "name": "Vijayanagar",
+      "kannada": "ವಿಜಯನಗರ",
       "type": "neighborhood",
-      "pos": [-15, 10],
-      "description": "Residential area in the northwest."
+      "pos": [-330, -255],
+      "lat_lon": [12.31768, 76.59277],
+      "footprint": [120, 100],
+      "enterable": false,
+      "description": "Tree-lined residential neighborhood in northwest Mysuru."
     },
     {
+      "id": "saraswathipuram",
       "name": "Saraswathipuram",
+      "kannada": "ಸರಸ್ವತಿಪುರಂ",
       "type": "neighborhood",
-      "pos": [-6, -2],
-      "description": "Quiet neighborhood near the university."
+      "pos": [-275, 115],
+      "lat_lon": [12.29847, 76.62843],
+      "footprint": [120, 100],
+      "enterable": false,
+      "description": "Quiet cultural neighborhood near the university and Crawford Hall."
+    }
+  ],
+  "circles": [
+    {
+      "id": "kr_circle",
+      "name": "KR Circle (Krishnaraja Wadiyar IV Statue)",
+      "kannada": "ಕೆ.ಆರ್. ವೃತ್ತ",
+      "pos": [-58, -98],
+      "lat_lon": [12.30878, 76.65307],
+      "radius": 20,
+      "has_statue": true
+    },
+    {
+      "id": "chamarajendra_circle",
+      "name": "Chamarajendra Wadiyar Circle",
+      "kannada": "ಚಾಮರಾಜೇಂದ್ರ ವೃತ್ತ",
+      "pos": [18, -76],
+      "lat_lon": [12.3074, 76.656],
+      "radius": 18,
+      "has_statue": true
+    },
+    {
+      "id": "hardinge_circle",
+      "name": "Hardinge Circle",
+      "kannada": "ಹಾರ್ಡಿಂಜ್ ವೃತ್ತ",
+      "pos": [134, -55],
+      "lat_lon": [12.30718, 76.66013],
+      "radius": 22,
+      "has_statue": true
+    },
+    {
+      "id": "ramaswamy_circle",
+      "name": "Ramaswamy Circle",
+      "kannada": "ರಾಮಸ್ವಾಮಿ ವೃತ್ತ",
+      "pos": [-110, 105],
+      "lat_lon": [12.2995, 76.649],
+      "radius": 16,
+      "has_statue": false
+    }
+  ],
+  "palace_gates": [
+    { "name": "Jaya Marthanda Gate", "side": "east", "pos": [86, 0], "lat_lon": [12.30496, 76.65783] },
+    { "name": "Balarama Gate", "side": "north", "pos": [0, -68], "lat_lon": [12.3072, 76.6552] },
+    { "name": "Varaha Gate", "side": "south", "pos": [0, 68], "lat_lon": [12.3032, 76.6552] },
+    { "name": "Jayarama Gate", "side": "northeast", "pos": [62, -62], "lat_lon": [12.3069, 76.657] }
+  ],
+  "road_corridors": [
+    {
+      "id": "sayyaji_rao_road",
+      "name": "Sayyaji Rao Road",
+      "kannada": "ಸಯ್ಯಾಜಿ ರಾವ್ ರಸ್ತೆ",
+      "width": 16,
+      "dasara_arches": true,
+      "points": [[-58, 125], [-58, -98], [-58, -158], [-58, -260]]
+    },
+    {
+      "id": "ashoka_road",
+      "name": "Ashoka Road",
+      "kannada": "ಅಶೋಕ ರಸ್ತೆ",
+      "width": 14,
+      "dasara_arches": true,
+      "points": [[28, -76], [28, -132], [58, -204], [76, -340]]
+    },
+    {
+      "id": "palace_ring_north",
+      "name": "Albert Victor / Palace North Road",
+      "kannada": "ಅರಮನೆ ಉತ್ತರ ರಸ್ತೆ",
+      "width": 15,
+      "dasara_arches": true,
+      "points": [[-175, -98], [-58, -98], [18, -76], [134, -55], [240, -55]]
+    },
+    {
+      "id": "jlb_road",
+      "name": "JLB Road",
+      "kannada": "ಜೆ.ಎಲ್.ಬಿ. ರಸ್ತೆ",
+      "width": 15,
+      "dasara_arches": false,
+      "points": [[-190, 165], [-190, -44], [-190, -180], [-190, -290]]
+    },
+    {
+      "id": "irwin_road",
+      "name": "Irwin Road",
+      "kannada": "ಇರ್ವಿನ್ ರಸ್ತೆ",
+      "width": 14,
+      "dasara_arches": false,
+      "points": [[-190, -204], [-58, -204], [88, -204], [210, -204]]
+    },
+    {
+      "id": "mirza_zoo_road",
+      "name": "Mirza / Zoo Road",
+      "kannada": "ಮೃಗಾಲಯ ರಸ್ತೆ",
+      "width": 14,
+      "dasara_arches": false,
+      "points": [[134, -55], [235, 188], [315, 118], [405, 86]]
+    },
+    {
+      "id": "palace_south_road",
+      "name": "MG / Palace South Boulevard",
+      "kannada": "ಅರಮನೆ ದಕ್ಷಿಣ ರಸ್ತೆ",
+      "width": 14,
+      "dasara_arches": false,
+      "points": [[-190, 105], [-110, 105], [0, 105], [134, 105], [235, 188]]
+    },
+    {
+      "id": "krs_highway",
+      "name": "KRS / Brindavan Road",
+      "kannada": "ಕೆ.ಆರ್.ಎಸ್. ರಸ್ತೆ",
+      "width": 14,
+      "dasara_arches": false,
+      "points": [[-190, -260], [-280, -320], [-360, -380]]
+    },
+    {
+      "id": "chamundi_road",
+      "name": "Chamundi Hill Road",
+      "kannada": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ ರಸ್ತೆ",
+      "width": 12,
+      "dasara_arches": false,
+      "points": [[134, 105], [190, 240], [230, 360]]
     }
   ]
 }
+
