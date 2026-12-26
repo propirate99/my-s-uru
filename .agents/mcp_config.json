@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"],
+      "env": {
+        "BLENDER_HOST": "127.0.0.1",
+        "BLENDER_PORT": "9868"
+      },
+      "timeoutSeconds": 600
+    },
+    "godot": {
+      "command": "node",
+      "args": [
+        "/Users/punithjayachandran/Claude Code/my-s-uru repository (fork)/my-s-uru/godot_project/addons/godot_antigravity_mcp/server/godot-antigravity-mcp.mjs"
+      ],
+      "env": {
+        "GODOT_BRIDGE_HOST": "127.0.0.1",
+        "GODOT_BRIDGE_WS_PORT": "6572",
+        "GODOT_BRIDGE_PORT": "6571"
+      }
+    },
+    "freellmapi": {
+      "command": "npx",
+      "args": ["-y", "freellmapi", "mcp"],
+      "env": {
+        "FREELLMAPI_URL": "http://localhost:3001"
+      }
+    },
+    "rea": {
+      "command": "npx",
+      "args": ["-y", "rea-agents@7.2.0", "mcp"],
+      "timeoutSeconds": 180
+    }
+  }
+}

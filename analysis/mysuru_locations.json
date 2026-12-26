@@ -1,0 +1,46 @@
+{
+  "locations": [
+    {
+      "name": "Mysuru Palace",
+      "type": "landmark",
+      "pos": [0, 0],
+      "description": "The historical heart of Mysuru."
+    },
+    {
+      "name": "Chamundi Hill",
+      "type": "landmark",
+      "pos": [5, -10],
+      "description": "Hilltop temple with panoramic city views."
+    },
+    {
+      "name": "Kukkarahalli Lake",
+      "type": "landmark",
+      "pos": [-8, 2],
+      "description": "Serene lake popular for morning walks."
+    },
+    {
+      "name": "St. Philomena's Church",
+      "type": "landmark",
+      "pos": [3, 8],
+      "description": "Gothic style cathedral."
+    },
+    {
+      "name": "Devaraja Market",
+      "type": "landmark",
+      "pos": [1, 2],
+      "description": "Centuries-old bustling traditional market."
+    },
+    {
+      "name": "Vijayanagar",
+      "type": "neighborhood",
+      "pos": [-15, 10],
+      "description": "Residential area in the northwest."
+    },
+    {
+      "name": "Saraswathipuram",
+      "type": "neighborhood",
+      "pos": [-6, -2],
+      "description": "Quiet neighborhood near the university."
+    }
+  ]
+}
